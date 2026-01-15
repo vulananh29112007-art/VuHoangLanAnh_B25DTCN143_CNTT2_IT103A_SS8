@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- saved from url=(0057)https://quochai0110.github.io/k25_html_css_ss08_thuchanh/ -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Đội Ngũ Bác Sĩ Nha Khoa</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./css2 rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body cz-shortcut-listen="true">
+    <!-- HEADER -->
+    <header class="header">
+      <h1>Đội Ngũ Bác Sĩ Nha Khoa</h1>
+      <p>Chuyên môn cao – Tận tâm – Uy tín hàng đầu</p>
+    </header>
+
+    <!-- NAV -->
+    <nav class="menu">
+      <a href="https://quochai0110.github.io/k25_html_css_ss08_thuchanh/#">Trang chủ</a>
+      <a href="https://quochai0110.github.io/k25_html_css_ss08_thuchanh/about.html">Giới thiệu</a>
+      <a href="https://quochai0110.github.io/k25_html_css_ss08_thuchanh/doctors.html">Bác sĩ</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img src="./wp2968489.jpg" alt="Đội ngũ bác sĩ">
+      <div class="hero-text-left">
+        <h2>Nơi gửi trọn niềm tin nụ cười</h2>
+        <p>
+          Phòng khám quy tụ đội ngũ bác sĩ nha khoa giàu kinh nghiệm, áp dụng
+          công nghệ hiện đại trong điều trị.
+        </p>
+      </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section class="section">
+      <h2>Đội ngũ bác sĩ</h2>
+
+      <div class="doctor-list">
+        <div class="doctor-card">
+          <h3>BS. Nguyễn Văn A</h3>
+          <p>Chuyên khoa Răng Hàm Mặt</p>
+        </div>
+
+        <div class="doctor-card">
+          <h3>BS. Trần Thị B</h3>
+          <p>Chuyên chỉnh nha</p>
+        </div>
+
+        <div class="doctor-card">
+          <h3>BS. Lê Văn C</h3>
+          <p>Nha khoa trẻ em</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST -->
+    <section class="section trust">
+      <h2>Uy tín &amp; cam kết</h2>
+      <ul>
+        <li>✔ Bác sĩ có chứng chỉ hành nghề</li>
+        <li>✔ Thiết bị hiện đại</li>
+        <li>✔ Hơn 10.000 khách hàng tin tưởng</li>
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2026 Trung tâm Nha khoa uy tín</p>
+      <p>Hotline: 0900 111 222</p>
+    </footer>
+    <script>
+      // Chặn menu chuột phải
+      document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+      // Chặn chọn văn bản (không tuyệt đối)
+      document.addEventListener("selectstart", (e) => e.preventDefault());
+
+      // Chặn kéo thả
+      document.addEventListener("dragstart", (e) => e.preventDefault());
+      document.addEventListener("keydown", (e) => {
+        const k = e.key.toLowerCase();
+
+        // F12
+        if (e.key === "F12") e.preventDefault();
+
+        // Ctrl+Shift+I / J / C (Chrome/Edge)
+        if (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c"))
+          e.preventDefault();
+
+        // Ctrl+U (view source)
+        if (e.ctrlKey && k === "u") e.preventDefault();
+
+        // Cmd+Opt+I (macOS)
+        if (e.metaKey && e.altKey && k === "i") e.preventDefault();
+      });
+    </script>
+  
+
+</body></html>
